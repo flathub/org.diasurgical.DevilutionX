@@ -25,12 +25,8 @@ modules:
       - -DCMAKE_BUILD_TYPE=Release
     sources:
       - type: archive
-        url: https://github.com/diasurgical/devilutionX/releases/download/1.5.5/devilutionx-src-fully-vendored.tar.xz
-        sha256: f42379cdf098a351a2020d9e6de1840c76e09113c792f73c6df34dec26818b04
-      - type: patch
-        path: fix-metainfo-1.5.5.patch
-        options:
-          - --binary
+        url: https://github.com/diasurgical/devilutionX/releases/download/1.5.6/devilutionx-src-fully-vendored.tar.xz
+        sha256: 22d23b769e289ea7ff5fb3946882e015249b36afcabb096795cf73774766388d
       # CJK fonts
       - type: file
         dest-filename: fonts.mpq
